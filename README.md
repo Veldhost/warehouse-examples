@@ -13,8 +13,6 @@ sample_orders  →  paid_orders  →  sales_by_day
 
 ## Run it
 
-> **Not ready to run yet.** The setup script needs the veldhost SDK, which is not on npm yet. Until this notice is gone, do not run `npm install` here.
-
 1. In veldhost, open **Data → Databases** and create a MariaDB warehouse database, for example `sales`.
 2. Choose **Import data** and load [data/sample_orders.csv](data/sample_orders.csv) into a new table called `sample_orders`.
 3. Create an [API token](https://veldhost.eu/docs/api-authentication) with the **read** and **data** scopes.
