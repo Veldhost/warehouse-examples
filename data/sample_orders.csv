@@ -1,0 +1,501 @@
+order_id,created_at,country,product,quantity,unit_price,status
+1,2026-09-01 11:15:00,NL,Hand grinder,1,49.00,paid
+2,2026-09-01 16:19:00,DE,Coffee beans 1 kg,2,18.50,paid
+3,2026-09-01 20:31:00,NL,Filter papers,4,4.20,paid
+4,2026-09-02 01:50:00,NL,Coffee beans 1 kg,1,18.50,paid
+5,2026-09-02 05:43:00,NL,Coffee beans 1 kg,2,18.50,paid
+6,2026-09-02 07:26:00,DE,Filter papers,2,4.20,paid
+7,2026-09-02 12:48:00,NL,Filter papers,1,4.20,paid
+8,2026-09-02 15:03:00,DE,Filter papers,3,4.20,paid
+9,2026-09-02 19:25:00,NL,Coffee beans 1 kg,2,18.50,paid
+10,2026-09-02 21:59:00,NL,Coffee beans 1 kg,4,18.50,paid
+11,2026-09-03 02:18:00,FR,Coffee beans 1 kg,1,18.50,paid
+12,2026-09-03 04:12:00,NL,Ceramic mug,4,12.00,paid
+13,2026-09-03 05:21:00,DE,Ceramic mug,3,12.00,paid
+14,2026-09-03 08:50:00,DE,Filter papers,4,4.20,paid
+15,2026-09-03 10:07:00,NL,Hand grinder,1,49.00,paid
+16,2026-09-03 13:15:00,FR,Filter papers,4,4.20,paid
+17,2026-09-03 17:02:00,NL,Ceramic mug,4,12.00,paid
+18,2026-09-03 18:31:00,NL,Filter papers,3,4.20,paid
+19,2026-09-03 21:07:00,FR,Filter papers,4,4.20,paid
+20,2026-09-04 01:26:00,NL,Filter papers,2,4.20,paid
+21,2026-09-04 06:37:00,NL,Coffee beans 1 kg,3,18.50,paid
+22,2026-09-04 10:21:00,NL,Hand grinder,2,49.00,paid
+23,2026-09-04 12:50:00,BE,Coffee beans 1 kg,2,18.50,paid
+24,2026-09-04 13:22:00,DE,Coffee beans 1 kg,3,18.50,cancelled
+25,2026-09-04 18:15:00,DE,Hand grinder,1,49.00,paid
+26,2026-09-04 23:31:00,NL,Filter papers,1,4.20,paid
+27,2026-09-05 03:26:00,NL,Coffee beans 1 kg,2,18.50,paid
+28,2026-09-05 04:52:00,NL,Coffee beans 1 kg,1,18.50,paid
+29,2026-09-05 09:56:00,NL,Coffee beans 1 kg,1,18.50,paid
+30,2026-09-05 12:12:00,NL,Filter papers,3,4.20,cancelled
+31,2026-09-05 15:48:00,NL,Filter papers,4,4.20,cancelled
+32,2026-09-05 20:16:00,NL,Filter papers,2,4.20,paid
+33,2026-09-05 23:41:00,NL,Ceramic mug,2,12.00,paid
+34,2026-09-06 01:56:00,DE,Hand grinder,2,49.00,paid
+35,2026-09-06 02:39:00,NL,Ceramic mug,1,12.00,paid
+36,2026-09-06 05:22:00,BE,Filter papers,3,4.20,paid
+37,2026-09-06 10:24:00,DE,Filter papers,2,4.20,paid
+38,2026-09-06 12:33:00,BE,Ceramic mug,2,12.00,paid
+39,2026-09-06 17:15:00,NL,Coffee beans 1 kg,1,18.50,paid
+40,2026-09-06 21:46:00,DE,Coffee beans 1 kg,3,18.50,paid
+41,2026-09-07 01:14:00,NL,Hand grinder,2,49.00,paid
+42,2026-09-07 05:44:00,NL,Coffee beans 1 kg,1,18.50,paid
+43,2026-09-07 09:10:00,NL,Ceramic mug,1,12.00,refunded
+44,2026-09-07 11:22:00,NL,Filter papers,3,4.20,paid
+45,2026-09-07 15:14:00,DE,Filter papers,1,4.20,paid
+46,2026-09-07 17:11:00,NL,Hand grinder,4,49.00,paid
+47,2026-09-07 18:55:00,DE,Filter papers,4,4.20,paid
+48,2026-09-07 22:24:00,DE,Coffee beans 1 kg,1,18.50,paid
+49,2026-09-07 23:46:00,FR,Filter papers,4,4.20,cancelled
+50,2026-09-08 01:55:00,NL,Ceramic mug,3,12.00,paid
+51,2026-09-08 06:41:00,DE,Coffee beans 1 kg,3,18.50,paid
+52,2026-09-08 08:18:00,DE,Coffee beans 1 kg,4,18.50,paid
+53,2026-09-08 13:12:00,FR,Filter papers,2,4.20,paid
+54,2026-09-08 18:10:00,BE,Filter papers,2,4.20,paid
+55,2026-09-08 19:56:00,NL,Coffee beans 1 kg,1,18.50,paid
+56,2026-09-08 23:12:00,DE,Filter papers,4,4.20,paid
+57,2026-09-09 00:36:00,NL,Ceramic mug,2,12.00,paid
+58,2026-09-09 01:56:00,DE,Filter papers,1,4.20,paid
+59,2026-09-09 06:44:00,NL,Filter papers,3,4.20,paid
+60,2026-09-09 11:47:00,DE,Ceramic mug,2,12.00,paid
+61,2026-09-09 14:29:00,BE,Ceramic mug,2,12.00,paid
+62,2026-09-09 16:09:00,NL,Filter papers,3,4.20,paid
+63,2026-09-09 18:42:00,NL,Filter papers,3,4.20,paid
+64,2026-09-09 20:31:00,DE,Hand grinder,3,49.00,paid
+65,2026-09-09 22:11:00,NL,Hand grinder,1,49.00,paid
+66,2026-09-10 02:50:00,DE,Coffee beans 1 kg,2,18.50,paid
+67,2026-09-10 07:00:00,NL,Hand grinder,4,49.00,paid
+68,2026-09-10 10:13:00,NL,Coffee beans 1 kg,3,18.50,paid
+69,2026-09-10 14:28:00,NL,Ceramic mug,3,12.00,paid
+70,2026-09-10 15:30:00,FR,Coffee beans 1 kg,2,18.50,cancelled
+71,2026-09-10 16:53:00,NL,Coffee beans 1 kg,2,18.50,paid
+72,2026-09-10 18:29:00,BE,Ceramic mug,3,12.00,paid
+73,2026-09-10 23:33:00,DE,Ceramic mug,3,12.00,paid
+74,2026-09-11 00:32:00,NL,Ceramic mug,1,12.00,paid
+75,2026-09-11 01:10:00,BE,Filter papers,1,4.20,paid
+76,2026-09-11 03:33:00,BE,Coffee beans 1 kg,4,18.50,paid
+77,2026-09-11 08:46:00,BE,Filter papers,2,4.20,paid
+78,2026-09-11 11:18:00,FR,Hand grinder,3,49.00,paid
+79,2026-09-11 13:31:00,DE,Hand grinder,2,49.00,paid
+80,2026-09-11 18:17:00,NL,Filter papers,1,4.20,cancelled
+81,2026-09-11 19:05:00,DE,Coffee beans 1 kg,2,18.50,paid
+82,2026-09-11 21:40:00,NL,Hand grinder,4,49.00,paid
+83,2026-09-12 02:49:00,NL,Ceramic mug,3,12.00,paid
+84,2026-09-12 05:16:00,BE,Coffee beans 1 kg,2,18.50,paid
+85,2026-09-12 08:43:00,BE,Hand grinder,1,49.00,paid
+86,2026-09-12 11:23:00,NL,Filter papers,4,4.20,paid
+87,2026-09-12 14:17:00,DE,Filter papers,1,4.20,paid
+88,2026-09-12 16:07:00,NL,Coffee beans 1 kg,3,18.50,cancelled
+89,2026-09-12 21:17:00,NL,Coffee beans 1 kg,3,18.50,paid
+90,2026-09-12 23:20:00,NL,Coffee beans 1 kg,4,18.50,paid
+91,2026-09-13 01:32:00,BE,Coffee beans 1 kg,1,18.50,paid
+92,2026-09-13 02:47:00,DE,Coffee beans 1 kg,4,18.50,paid
+93,2026-09-13 05:52:00,NL,Filter papers,2,4.20,paid
+94,2026-09-13 09:41:00,DE,Ceramic mug,4,12.00,paid
+95,2026-09-13 11:25:00,BE,Coffee beans 1 kg,4,18.50,paid
+96,2026-09-13 16:13:00,DE,Coffee beans 1 kg,1,18.50,paid
+97,2026-09-13 21:42:00,DE,Ceramic mug,2,12.00,paid
+98,2026-09-13 22:33:00,NL,Coffee beans 1 kg,1,18.50,paid
+99,2026-09-14 02:54:00,DE,Filter papers,2,4.20,paid
+100,2026-09-14 03:25:00,NL,Filter papers,1,4.20,paid
+101,2026-09-14 04:28:00,NL,Ceramic mug,1,12.00,paid
+102,2026-09-14 06:58:00,NL,Ceramic mug,4,12.00,paid
+103,2026-09-14 10:43:00,BE,Coffee beans 1 kg,3,18.50,paid
+104,2026-09-14 12:54:00,NL,Coffee beans 1 kg,3,18.50,paid
+105,2026-09-14 15:59:00,NL,Filter papers,4,4.20,paid
+106,2026-09-14 18:46:00,NL,Hand grinder,2,49.00,paid
+107,2026-09-14 21:44:00,NL,Ceramic mug,4,12.00,paid
+108,2026-09-14 23:14:00,DE,Hand grinder,3,49.00,cancelled
+109,2026-09-15 03:46:00,NL,Coffee beans 1 kg,4,18.50,cancelled
+110,2026-09-15 07:34:00,FR,Coffee beans 1 kg,2,18.50,paid
+111,2026-09-15 08:50:00,DE,Coffee beans 1 kg,3,18.50,paid
+112,2026-09-15 13:40:00,NL,Coffee beans 1 kg,3,18.50,paid
+113,2026-09-15 18:18:00,NL,Filter papers,4,4.20,paid
+114,2026-09-15 22:15:00,NL,Coffee beans 1 kg,3,18.50,paid
+115,2026-09-15 23:46:00,NL,Ceramic mug,3,12.00,paid
+116,2026-09-16 01:17:00,NL,Hand grinder,1,49.00,refunded
+117,2026-09-16 04:15:00,NL,Coffee beans 1 kg,4,18.50,cancelled
+118,2026-09-16 05:24:00,NL,Coffee beans 1 kg,3,18.50,paid
+119,2026-09-16 08:17:00,BE,Coffee beans 1 kg,3,18.50,paid
+120,2026-09-16 10:03:00,NL,Coffee beans 1 kg,3,18.50,paid
+121,2026-09-16 13:44:00,NL,Ceramic mug,1,12.00,paid
+122,2026-09-16 17:38:00,FR,Ceramic mug,2,12.00,paid
+123,2026-09-16 18:33:00,NL,Hand grinder,2,49.00,paid
+124,2026-09-16 21:29:00,BE,Filter papers,2,4.20,paid
+125,2026-09-17 01:31:00,NL,Coffee beans 1 kg,3,18.50,paid
+126,2026-09-17 04:03:00,DE,Coffee beans 1 kg,4,18.50,paid
+127,2026-09-17 05:55:00,DE,Coffee beans 1 kg,4,18.50,paid
+128,2026-09-17 10:16:00,FR,Ceramic mug,4,12.00,paid
+129,2026-09-17 15:26:00,NL,Coffee beans 1 kg,3,18.50,paid
+130,2026-09-17 18:39:00,NL,Coffee beans 1 kg,2,18.50,paid
+131,2026-09-17 22:40:00,DE,Coffee beans 1 kg,2,18.50,paid
+132,2026-09-18 02:03:00,NL,Ceramic mug,3,12.00,paid
+133,2026-09-18 06:50:00,BE,Filter papers,2,4.20,paid
+134,2026-09-18 09:27:00,DE,Coffee beans 1 kg,4,18.50,cancelled
+135,2026-09-18 10:08:00,NL,Coffee beans 1 kg,4,18.50,cancelled
+136,2026-09-18 14:48:00,NL,Coffee beans 1 kg,4,18.50,cancelled
+137,2026-09-18 17:25:00,NL,Ceramic mug,2,12.00,paid
+138,2026-09-18 18:50:00,DE,Hand grinder,4,49.00,paid
+139,2026-09-18 19:40:00,NL,Coffee beans 1 kg,1,18.50,paid
+140,2026-09-18 22:45:00,DE,Hand grinder,4,49.00,paid
+141,2026-09-19 00:12:00,NL,Coffee beans 1 kg,2,18.50,paid
+142,2026-09-19 02:36:00,NL,Ceramic mug,3,12.00,cancelled
+143,2026-09-19 05:28:00,DE,Hand grinder,2,49.00,paid
+144,2026-09-19 07:58:00,NL,Filter papers,4,4.20,paid
+145,2026-09-19 11:05:00,NL,Coffee beans 1 kg,4,18.50,paid
+146,2026-09-19 13:31:00,FR,Filter papers,2,4.20,paid
+147,2026-09-19 16:54:00,NL,Ceramic mug,4,12.00,paid
+148,2026-09-19 19:53:00,DE,Ceramic mug,2,12.00,paid
+149,2026-09-19 22:05:00,BE,Coffee beans 1 kg,2,18.50,paid
+150,2026-09-20 00:50:00,NL,Ceramic mug,4,12.00,paid
+151,2026-09-20 03:14:00,BE,Filter papers,1,4.20,cancelled
+152,2026-09-20 04:58:00,NL,Ceramic mug,1,12.00,cancelled
+153,2026-09-20 06:40:00,DE,Filter papers,2,4.20,paid
+154,2026-09-20 09:50:00,FR,Ceramic mug,2,12.00,paid
+155,2026-09-20 11:54:00,DE,Filter papers,4,4.20,paid
+156,2026-09-20 15:37:00,FR,Ceramic mug,4,12.00,paid
+157,2026-09-20 16:08:00,NL,Coffee beans 1 kg,4,18.50,cancelled
+158,2026-09-20 17:41:00,BE,Filter papers,4,4.20,paid
+159,2026-09-20 20:49:00,NL,Ceramic mug,1,12.00,paid
+160,2026-09-20 22:59:00,FR,Coffee beans 1 kg,2,18.50,paid
+161,2026-09-21 03:31:00,NL,Coffee beans 1 kg,4,18.50,paid
+162,2026-09-21 04:18:00,BE,Filter papers,1,4.20,paid
+163,2026-09-21 05:20:00,NL,Ceramic mug,3,12.00,paid
+164,2026-09-21 06:12:00,DE,Coffee beans 1 kg,3,18.50,refunded
+165,2026-09-21 09:14:00,BE,Coffee beans 1 kg,1,18.50,paid
+166,2026-09-21 11:43:00,DE,Coffee beans 1 kg,4,18.50,cancelled
+167,2026-09-21 15:30:00,BE,Ceramic mug,4,12.00,paid
+168,2026-09-21 20:14:00,BE,Coffee beans 1 kg,3,18.50,paid
+169,2026-09-21 22:01:00,NL,Filter papers,3,4.20,paid
+170,2026-09-21 23:11:00,NL,Filter papers,2,4.20,paid
+171,2026-09-22 00:14:00,NL,Filter papers,3,4.20,paid
+172,2026-09-22 04:22:00,FR,Ceramic mug,3,12.00,paid
+173,2026-09-22 06:38:00,NL,Coffee beans 1 kg,4,18.50,paid
+174,2026-09-22 08:16:00,DE,Filter papers,2,4.20,paid
+175,2026-09-22 09:48:00,NL,Ceramic mug,3,12.00,paid
+176,2026-09-22 13:28:00,NL,Coffee beans 1 kg,4,18.50,paid
+177,2026-09-22 16:03:00,NL,Coffee beans 1 kg,2,18.50,paid
+178,2026-09-22 19:55:00,NL,Coffee beans 1 kg,2,18.50,paid
+179,2026-09-22 21:16:00,FR,Filter papers,1,4.20,paid
+180,2026-09-22 23:44:00,BE,Ceramic mug,1,12.00,paid
+181,2026-09-23 02:13:00,NL,Coffee beans 1 kg,2,18.50,refunded
+182,2026-09-23 05:53:00,NL,Filter papers,3,4.20,paid
+183,2026-09-23 06:26:00,DE,Coffee beans 1 kg,3,18.50,paid
+184,2026-09-23 10:04:00,NL,Coffee beans 1 kg,3,18.50,paid
+185,2026-09-23 12:18:00,BE,Ceramic mug,4,12.00,paid
+186,2026-09-23 14:22:00,NL,Filter papers,1,4.20,paid
+187,2026-09-23 19:32:00,NL,Filter papers,4,4.20,paid
+188,2026-09-23 21:21:00,NL,Filter papers,2,4.20,paid
+189,2026-09-24 00:09:00,NL,Filter papers,3,4.20,paid
+190,2026-09-24 01:05:00,DE,Coffee beans 1 kg,3,18.50,paid
+191,2026-09-24 01:44:00,FR,Ceramic mug,3,12.00,paid
+192,2026-09-24 05:34:00,NL,Ceramic mug,1,12.00,paid
+193,2026-09-24 07:24:00,BE,Filter papers,4,4.20,paid
+194,2026-09-24 11:00:00,NL,Filter papers,1,4.20,paid
+195,2026-09-24 12:42:00,BE,Filter papers,1,4.20,paid
+196,2026-09-24 16:21:00,NL,Ceramic mug,3,12.00,paid
+197,2026-09-24 21:17:00,NL,Coffee beans 1 kg,4,18.50,paid
+198,2026-09-24 23:28:00,BE,Coffee beans 1 kg,1,18.50,cancelled
+199,2026-09-25 04:05:00,DE,Coffee beans 1 kg,4,18.50,paid
+200,2026-09-25 05:57:00,BE,Filter papers,4,4.20,paid
+201,2026-09-25 08:07:00,NL,Ceramic mug,2,12.00,paid
+202,2026-09-25 13:02:00,NL,Coffee beans 1 kg,2,18.50,paid
+203,2026-09-25 15:10:00,DE,Coffee beans 1 kg,1,18.50,paid
+204,2026-09-25 18:25:00,DE,Coffee beans 1 kg,3,18.50,paid
+205,2026-09-25 21:32:00,NL,Filter papers,3,4.20,paid
+206,2026-09-26 01:46:00,NL,Coffee beans 1 kg,4,18.50,paid
+207,2026-09-26 06:04:00,BE,Ceramic mug,4,12.00,paid
+208,2026-09-26 10:36:00,NL,Filter papers,3,4.20,paid
+209,2026-09-26 11:52:00,DE,Ceramic mug,1,12.00,paid
+210,2026-09-26 13:28:00,DE,Coffee beans 1 kg,1,18.50,paid
+211,2026-09-26 18:16:00,DE,Ceramic mug,2,12.00,paid
+212,2026-09-26 19:19:00,DE,Hand grinder,1,49.00,paid
+213,2026-09-27 00:00:00,BE,Coffee beans 1 kg,2,18.50,paid
+214,2026-09-27 02:23:00,NL,Coffee beans 1 kg,3,18.50,paid
+215,2026-09-27 05:13:00,NL,Ceramic mug,3,12.00,paid
+216,2026-09-27 09:48:00,NL,Coffee beans 1 kg,2,18.50,paid
+217,2026-09-27 10:36:00,NL,Coffee beans 1 kg,3,18.50,paid
+218,2026-09-27 14:18:00,BE,Coffee beans 1 kg,1,18.50,paid
+219,2026-09-27 15:12:00,NL,Filter papers,4,4.20,paid
+220,2026-09-27 20:38:00,BE,Filter papers,3,4.20,cancelled
+221,2026-09-28 00:29:00,NL,Ceramic mug,4,12.00,cancelled
+222,2026-09-28 05:54:00,NL,Coffee beans 1 kg,1,18.50,paid
+223,2026-09-28 07:54:00,FR,Filter papers,3,4.20,paid
+224,2026-09-28 10:33:00,FR,Coffee beans 1 kg,3,18.50,paid
+225,2026-09-28 11:20:00,NL,Coffee beans 1 kg,4,18.50,paid
+226,2026-09-28 14:56:00,NL,Ceramic mug,2,12.00,paid
+227,2026-09-28 15:49:00,NL,Coffee beans 1 kg,3,18.50,paid
+228,2026-09-28 20:46:00,NL,Coffee beans 1 kg,3,18.50,paid
+229,2026-09-28 23:00:00,BE,Coffee beans 1 kg,2,18.50,paid
+230,2026-09-29 01:34:00,NL,Ceramic mug,1,12.00,paid
+231,2026-09-29 04:22:00,NL,Filter papers,1,4.20,paid
+232,2026-09-29 09:39:00,DE,Ceramic mug,4,12.00,paid
+233,2026-09-29 14:34:00,NL,Ceramic mug,1,12.00,paid
+234,2026-09-29 19:36:00,NL,Coffee beans 1 kg,2,18.50,paid
+235,2026-09-29 20:59:00,DE,Coffee beans 1 kg,2,18.50,paid
+236,2026-09-29 23:11:00,DE,Filter papers,4,4.20,paid
+237,2026-09-30 01:10:00,NL,Filter papers,1,4.20,cancelled
+238,2026-09-30 05:44:00,NL,Ceramic mug,4,12.00,paid
+239,2026-09-30 10:12:00,DE,Coffee beans 1 kg,2,18.50,paid
+240,2026-09-30 11:35:00,DE,Coffee beans 1 kg,1,18.50,paid
+241,2026-09-30 14:19:00,NL,Ceramic mug,4,12.00,paid
+242,2026-09-30 19:16:00,NL,Hand grinder,2,49.00,paid
+243,2026-10-01 00:05:00,NL,Coffee beans 1 kg,2,18.50,paid
+244,2026-10-01 02:18:00,DE,Hand grinder,3,49.00,paid
+245,2026-10-01 06:07:00,NL,Coffee beans 1 kg,4,18.50,paid
+246,2026-10-01 11:08:00,BE,Ceramic mug,4,12.00,cancelled
+247,2026-10-01 13:37:00,NL,Filter papers,2,4.20,paid
+248,2026-10-01 19:06:00,BE,Coffee beans 1 kg,2,18.50,paid
+249,2026-10-01 20:33:00,FR,Coffee beans 1 kg,3,18.50,cancelled
+250,2026-10-01 21:17:00,NL,Coffee beans 1 kg,1,18.50,paid
+251,2026-10-01 22:10:00,DE,Coffee beans 1 kg,3,18.50,paid
+252,2026-10-02 03:13:00,NL,Ceramic mug,4,12.00,paid
+253,2026-10-02 05:28:00,NL,Coffee beans 1 kg,1,18.50,paid
+254,2026-10-02 08:25:00,NL,Filter papers,2,4.20,paid
+255,2026-10-02 11:47:00,NL,Filter papers,3,4.20,refunded
+256,2026-10-02 12:41:00,NL,Ceramic mug,3,12.00,paid
+257,2026-10-02 17:28:00,NL,Filter papers,1,4.20,paid
+258,2026-10-02 18:13:00,BE,Filter papers,3,4.20,paid
+259,2026-10-02 19:07:00,NL,Filter papers,1,4.20,paid
+260,2026-10-02 22:04:00,NL,Coffee beans 1 kg,2,18.50,paid
+261,2026-10-02 23:01:00,NL,Coffee beans 1 kg,4,18.50,paid
+262,2026-10-03 01:05:00,DE,Hand grinder,3,49.00,paid
+263,2026-10-03 02:56:00,NL,Coffee beans 1 kg,2,18.50,paid
+264,2026-10-03 04:22:00,BE,Hand grinder,4,49.00,paid
+265,2026-10-03 09:39:00,DE,Ceramic mug,3,12.00,paid
+266,2026-10-03 13:31:00,DE,Ceramic mug,4,12.00,paid
+267,2026-10-03 14:13:00,NL,Coffee beans 1 kg,4,18.50,refunded
+268,2026-10-03 18:59:00,FR,Coffee beans 1 kg,2,18.50,cancelled
+269,2026-10-03 20:33:00,BE,Filter papers,1,4.20,paid
+270,2026-10-03 23:50:00,BE,Filter papers,4,4.20,paid
+271,2026-10-04 03:05:00,NL,Coffee beans 1 kg,3,18.50,paid
+272,2026-10-04 04:39:00,DE,Coffee beans 1 kg,2,18.50,paid
+273,2026-10-04 07:25:00,DE,Coffee beans 1 kg,2,18.50,paid
+274,2026-10-04 10:01:00,DE,Ceramic mug,3,12.00,paid
+275,2026-10-04 13:18:00,NL,Hand grinder,1,49.00,paid
+276,2026-10-04 14:40:00,NL,Coffee beans 1 kg,2,18.50,paid
+277,2026-10-04 17:42:00,NL,Filter papers,1,4.20,paid
+278,2026-10-04 21:30:00,NL,Filter papers,4,4.20,paid
+279,2026-10-05 02:16:00,NL,Hand grinder,1,49.00,paid
+280,2026-10-05 06:13:00,NL,Coffee beans 1 kg,4,18.50,paid
+281,2026-10-05 11:43:00,NL,Ceramic mug,2,12.00,paid
+282,2026-10-05 17:11:00,DE,Ceramic mug,1,12.00,paid
+283,2026-10-05 20:21:00,DE,Coffee beans 1 kg,4,18.50,paid
+284,2026-10-06 00:15:00,DE,Ceramic mug,3,12.00,paid
+285,2026-10-06 04:52:00,DE,Filter papers,4,4.20,paid
+286,2026-10-06 06:55:00,NL,Ceramic mug,1,12.00,paid
+287,2026-10-06 11:35:00,NL,Ceramic mug,3,12.00,paid
+288,2026-10-06 13:27:00,FR,Ceramic mug,2,12.00,paid
+289,2026-10-06 14:48:00,NL,Ceramic mug,2,12.00,paid
+290,2026-10-06 19:40:00,BE,Coffee beans 1 kg,3,18.50,paid
+291,2026-10-06 23:40:00,NL,Ceramic mug,2,12.00,paid
+292,2026-10-07 01:12:00,DE,Ceramic mug,1,12.00,paid
+293,2026-10-07 04:57:00,NL,Filter papers,4,4.20,refunded
+294,2026-10-07 08:27:00,NL,Filter papers,3,4.20,paid
+295,2026-10-07 13:26:00,FR,Hand grinder,4,49.00,paid
+296,2026-10-07 15:20:00,BE,Coffee beans 1 kg,2,18.50,paid
+297,2026-10-07 20:37:00,BE,Ceramic mug,2,12.00,paid
+298,2026-10-08 00:38:00,NL,Filter papers,2,4.20,paid
+299,2026-10-08 05:08:00,BE,Coffee beans 1 kg,3,18.50,paid
+300,2026-10-08 07:47:00,DE,Hand grinder,4,49.00,paid
+301,2026-10-08 10:40:00,DE,Coffee beans 1 kg,3,18.50,paid
+302,2026-10-08 14:49:00,NL,Filter papers,3,4.20,paid
+303,2026-10-08 17:54:00,NL,Ceramic mug,3,12.00,paid
+304,2026-10-08 19:35:00,NL,Filter papers,1,4.20,paid
+305,2026-10-08 21:52:00,DE,Hand grinder,3,49.00,paid
+306,2026-10-09 03:18:00,NL,Coffee beans 1 kg,4,18.50,paid
+307,2026-10-09 05:06:00,NL,Coffee beans 1 kg,2,18.50,paid
+308,2026-10-09 06:22:00,BE,Filter papers,3,4.20,paid
+309,2026-10-09 08:41:00,DE,Filter papers,4,4.20,paid
+310,2026-10-09 10:10:00,NL,Filter papers,2,4.20,paid
+311,2026-10-09 14:42:00,NL,Filter papers,4,4.20,refunded
+312,2026-10-09 19:23:00,NL,Coffee beans 1 kg,1,18.50,paid
+313,2026-10-09 22:37:00,DE,Filter papers,3,4.20,paid
+314,2026-10-10 02:18:00,FR,Filter papers,1,4.20,paid
+315,2026-10-10 05:52:00,NL,Filter papers,1,4.20,paid
+316,2026-10-10 09:11:00,NL,Ceramic mug,4,12.00,paid
+317,2026-10-10 10:54:00,DE,Coffee beans 1 kg,2,18.50,paid
+318,2026-10-10 14:31:00,BE,Coffee beans 1 kg,2,18.50,paid
+319,2026-10-10 17:56:00,DE,Filter papers,3,4.20,paid
+320,2026-10-10 22:38:00,DE,Filter papers,3,4.20,paid
+321,2026-10-11 02:04:00,DE,Hand grinder,1,49.00,paid
+322,2026-10-11 05:16:00,NL,Ceramic mug,1,12.00,paid
+323,2026-10-11 06:06:00,DE,Filter papers,4,4.20,paid
+324,2026-10-11 07:01:00,NL,Filter papers,1,4.20,paid
+325,2026-10-11 11:34:00,DE,Filter papers,4,4.20,paid
+326,2026-10-11 12:46:00,DE,Coffee beans 1 kg,4,18.50,paid
+327,2026-10-11 14:45:00,NL,Coffee beans 1 kg,1,18.50,paid
+328,2026-10-11 16:06:00,DE,Ceramic mug,3,12.00,paid
+329,2026-10-11 17:47:00,DE,Ceramic mug,3,12.00,paid
+330,2026-10-11 19:51:00,NL,Filter papers,4,4.20,paid
+331,2026-10-12 01:17:00,NL,Hand grinder,1,49.00,paid
+332,2026-10-12 05:22:00,FR,Filter papers,4,4.20,paid
+333,2026-10-12 09:10:00,FR,Filter papers,2,4.20,paid
+334,2026-10-12 13:11:00,NL,Filter papers,4,4.20,paid
+335,2026-10-12 14:58:00,NL,Filter papers,1,4.20,paid
+336,2026-10-12 16:30:00,BE,Hand grinder,2,49.00,paid
+337,2026-10-12 18:06:00,NL,Filter papers,2,4.20,paid
+338,2026-10-12 20:11:00,NL,Ceramic mug,2,12.00,paid
+339,2026-10-12 21:24:00,DE,Coffee beans 1 kg,4,18.50,paid
+340,2026-10-13 00:04:00,NL,Ceramic mug,1,12.00,paid
+341,2026-10-13 00:41:00,DE,Ceramic mug,1,12.00,paid
+342,2026-10-13 03:50:00,NL,Ceramic mug,4,12.00,paid
+343,2026-10-13 07:01:00,DE,Coffee beans 1 kg,4,18.50,paid
+344,2026-10-13 08:56:00,BE,Coffee beans 1 kg,3,18.50,cancelled
+345,2026-10-13 10:49:00,NL,Filter papers,4,4.20,paid
+346,2026-10-13 15:10:00,BE,Hand grinder,3,49.00,paid
+347,2026-10-13 16:11:00,DE,Filter papers,3,4.20,paid
+348,2026-10-13 16:48:00,DE,Ceramic mug,3,12.00,paid
+349,2026-10-13 19:24:00,DE,Coffee beans 1 kg,2,18.50,paid
+350,2026-10-13 22:19:00,NL,Filter papers,3,4.20,paid
+351,2026-10-14 03:49:00,BE,Ceramic mug,1,12.00,paid
+352,2026-10-14 05:31:00,BE,Ceramic mug,2,12.00,paid
+353,2026-10-14 10:41:00,BE,Filter papers,3,4.20,paid
+354,2026-10-14 15:47:00,BE,Filter papers,2,4.20,paid
+355,2026-10-14 18:16:00,NL,Coffee beans 1 kg,4,18.50,paid
+356,2026-10-14 20:31:00,DE,Hand grinder,1,49.00,paid
+357,2026-10-15 00:56:00,DE,Filter papers,3,4.20,paid
+358,2026-10-15 03:25:00,DE,Filter papers,3,4.20,paid
+359,2026-10-15 08:22:00,DE,Coffee beans 1 kg,2,18.50,paid
+360,2026-10-15 10:30:00,BE,Coffee beans 1 kg,3,18.50,paid
+361,2026-10-15 15:48:00,BE,Coffee beans 1 kg,2,18.50,paid
+362,2026-10-15 20:30:00,NL,Coffee beans 1 kg,4,18.50,paid
+363,2026-10-15 22:19:00,NL,Coffee beans 1 kg,3,18.50,paid
+364,2026-10-15 22:59:00,NL,Coffee beans 1 kg,4,18.50,paid
+365,2026-10-16 01:18:00,BE,Coffee beans 1 kg,4,18.50,paid
+366,2026-10-16 05:36:00,BE,Ceramic mug,2,12.00,paid
+367,2026-10-16 06:25:00,FR,Coffee beans 1 kg,4,18.50,paid
+368,2026-10-16 07:21:00,NL,Coffee beans 1 kg,4,18.50,paid
+369,2026-10-16 08:23:00,DE,Ceramic mug,1,12.00,paid
+370,2026-10-16 09:39:00,DE,Coffee beans 1 kg,1,18.50,cancelled
+371,2026-10-16 14:28:00,NL,Filter papers,2,4.20,paid
+372,2026-10-16 16:58:00,NL,Hand grinder,1,49.00,cancelled
+373,2026-10-16 20:28:00,DE,Coffee beans 1 kg,1,18.50,paid
+374,2026-10-16 21:22:00,DE,Coffee beans 1 kg,4,18.50,paid
+375,2026-10-16 23:06:00,NL,Coffee beans 1 kg,2,18.50,paid
+376,2026-10-17 02:08:00,NL,Filter papers,1,4.20,paid
+377,2026-10-17 05:48:00,NL,Coffee beans 1 kg,4,18.50,paid
+378,2026-10-17 10:03:00,NL,Coffee beans 1 kg,1,18.50,paid
+379,2026-10-17 12:12:00,NL,Ceramic mug,2,12.00,paid
+380,2026-10-17 15:53:00,NL,Ceramic mug,4,12.00,cancelled
+381,2026-10-17 19:40:00,DE,Ceramic mug,4,12.00,cancelled
+382,2026-10-17 22:55:00,NL,Ceramic mug,3,12.00,paid
+383,2026-10-18 01:18:00,NL,Ceramic mug,4,12.00,paid
+384,2026-10-18 03:02:00,NL,Filter papers,4,4.20,paid
+385,2026-10-18 04:51:00,DE,Coffee beans 1 kg,3,18.50,paid
+386,2026-10-18 06:46:00,NL,Coffee beans 1 kg,4,18.50,refunded
+387,2026-10-18 08:14:00,DE,Coffee beans 1 kg,2,18.50,paid
+388,2026-10-18 11:10:00,BE,Coffee beans 1 kg,3,18.50,paid
+389,2026-10-18 13:53:00,FR,Hand grinder,1,49.00,paid
+390,2026-10-18 17:55:00,NL,Ceramic mug,3,12.00,paid
+391,2026-10-18 18:33:00,DE,Filter papers,2,4.20,paid
+392,2026-10-18 23:32:00,NL,Coffee beans 1 kg,1,18.50,refunded
+393,2026-10-19 01:53:00,NL,Coffee beans 1 kg,2,18.50,paid
+394,2026-10-19 04:20:00,NL,Ceramic mug,1,12.00,paid
+395,2026-10-19 09:03:00,NL,Ceramic mug,2,12.00,paid
+396,2026-10-19 11:11:00,NL,Filter papers,1,4.20,paid
+397,2026-10-19 16:07:00,DE,Filter papers,1,4.20,paid
+398,2026-10-19 19:34:00,BE,Coffee beans 1 kg,4,18.50,paid
+399,2026-10-19 23:33:00,NL,Ceramic mug,3,12.00,paid
+400,2026-10-20 04:51:00,NL,Ceramic mug,2,12.00,paid
+401,2026-10-20 10:15:00,NL,Filter papers,4,4.20,cancelled
+402,2026-10-20 11:21:00,DE,Coffee beans 1 kg,3,18.50,paid
+403,2026-10-20 15:06:00,BE,Filter papers,3,4.20,paid
+404,2026-10-20 19:49:00,NL,Filter papers,2,4.20,paid
+405,2026-10-20 21:04:00,NL,Coffee beans 1 kg,1,18.50,paid
+406,2026-10-21 02:18:00,NL,Ceramic mug,1,12.00,refunded
+407,2026-10-21 04:27:00,BE,Coffee beans 1 kg,4,18.50,paid
+408,2026-10-21 08:44:00,BE,Coffee beans 1 kg,2,18.50,paid
+409,2026-10-21 10:17:00,DE,Filter papers,3,4.20,paid
+410,2026-10-21 11:49:00,NL,Filter papers,2,4.20,paid
+411,2026-10-21 13:34:00,NL,Filter papers,4,4.20,paid
+412,2026-10-21 14:13:00,NL,Hand grinder,4,49.00,paid
+413,2026-10-21 19:12:00,FR,Coffee beans 1 kg,1,18.50,paid
+414,2026-10-21 22:35:00,BE,Filter papers,4,4.20,paid
+415,2026-10-22 03:53:00,BE,Ceramic mug,4,12.00,paid
+416,2026-10-22 04:50:00,NL,Coffee beans 1 kg,3,18.50,paid
+417,2026-10-22 08:56:00,NL,Filter papers,1,4.20,paid
+418,2026-10-22 10:01:00,NL,Coffee beans 1 kg,1,18.50,paid
+419,2026-10-22 14:06:00,BE,Hand grinder,4,49.00,paid
+420,2026-10-22 14:56:00,DE,Coffee beans 1 kg,3,18.50,refunded
+421,2026-10-22 17:45:00,BE,Filter papers,1,4.20,paid
+422,2026-10-22 20:23:00,NL,Coffee beans 1 kg,2,18.50,cancelled
+423,2026-10-22 23:20:00,NL,Coffee beans 1 kg,2,18.50,paid
+424,2026-10-23 04:13:00,NL,Ceramic mug,2,12.00,paid
+425,2026-10-23 09:04:00,NL,Coffee beans 1 kg,4,18.50,paid
+426,2026-10-23 11:54:00,NL,Coffee beans 1 kg,3,18.50,paid
+427,2026-10-23 17:15:00,NL,Coffee beans 1 kg,3,18.50,paid
+428,2026-10-23 22:25:00,NL,Coffee beans 1 kg,3,18.50,paid
+429,2026-10-24 01:45:00,DE,Coffee beans 1 kg,4,18.50,cancelled
+430,2026-10-24 05:37:00,NL,Coffee beans 1 kg,2,18.50,paid
+431,2026-10-24 08:53:00,NL,Filter papers,2,4.20,paid
+432,2026-10-24 09:34:00,NL,Coffee beans 1 kg,3,18.50,paid
+433,2026-10-24 10:35:00,BE,Filter papers,3,4.20,paid
+434,2026-10-24 12:00:00,FR,Filter papers,2,4.20,paid
+435,2026-10-24 15:30:00,NL,Coffee beans 1 kg,3,18.50,paid
+436,2026-10-24 20:25:00,BE,Coffee beans 1 kg,4,18.50,paid
+437,2026-10-24 22:00:00,NL,Filter papers,4,4.20,paid
+438,2026-10-25 03:29:00,NL,Coffee beans 1 kg,2,18.50,paid
+439,2026-10-25 06:22:00,DE,Ceramic mug,4,12.00,paid
+440,2026-10-25 10:46:00,NL,Coffee beans 1 kg,3,18.50,paid
+441,2026-10-25 16:00:00,DE,Filter papers,1,4.20,paid
+442,2026-10-25 20:45:00,NL,Coffee beans 1 kg,3,18.50,paid
+443,2026-10-26 00:58:00,DE,Filter papers,1,4.20,paid
+444,2026-10-26 04:17:00,BE,Coffee beans 1 kg,2,18.50,cancelled
+445,2026-10-26 06:31:00,BE,Hand grinder,1,49.00,paid
+446,2026-10-26 09:12:00,NL,Filter papers,3,4.20,paid
+447,2026-10-26 13:25:00,DE,Filter papers,4,4.20,paid
+448,2026-10-26 16:58:00,DE,Coffee beans 1 kg,4,18.50,cancelled
+449,2026-10-26 18:02:00,NL,Filter papers,3,4.20,paid
+450,2026-10-26 23:19:00,NL,Hand grinder,2,49.00,cancelled
+451,2026-10-27 03:58:00,BE,Filter papers,3,4.20,paid
+452,2026-10-27 05:15:00,NL,Coffee beans 1 kg,1,18.50,paid
+453,2026-10-27 10:07:00,DE,Coffee beans 1 kg,3,18.50,paid
+454,2026-10-27 14:57:00,NL,Ceramic mug,2,12.00,paid
+455,2026-10-27 19:48:00,BE,Coffee beans 1 kg,4,18.50,paid
+456,2026-10-28 01:07:00,NL,Filter papers,1,4.20,paid
+457,2026-10-28 01:42:00,NL,Ceramic mug,1,12.00,refunded
+458,2026-10-28 05:35:00,DE,Ceramic mug,1,12.00,paid
+459,2026-10-28 10:19:00,DE,Ceramic mug,2,12.00,paid
+460,2026-10-28 14:19:00,NL,Filter papers,1,4.20,paid
+461,2026-10-28 15:27:00,DE,Coffee beans 1 kg,4,18.50,paid
+462,2026-10-28 16:28:00,DE,Filter papers,3,4.20,paid
+463,2026-10-28 18:59:00,NL,Coffee beans 1 kg,3,18.50,paid
+464,2026-10-29 00:27:00,NL,Coffee beans 1 kg,4,18.50,paid
+465,2026-10-29 02:49:00,DE,Ceramic mug,1,12.00,paid
+466,2026-10-29 05:21:00,NL,Coffee beans 1 kg,2,18.50,paid
+467,2026-10-29 09:44:00,DE,Coffee beans 1 kg,4,18.50,cancelled
+468,2026-10-29 10:48:00,NL,Coffee beans 1 kg,2,18.50,paid
+469,2026-10-29 14:42:00,NL,Ceramic mug,2,12.00,paid
+470,2026-10-29 16:39:00,NL,Coffee beans 1 kg,3,18.50,paid
+471,2026-10-29 20:14:00,DE,Coffee beans 1 kg,4,18.50,paid
+472,2026-10-29 21:17:00,NL,Hand grinder,3,49.00,paid
+473,2026-10-30 01:05:00,NL,Coffee beans 1 kg,2,18.50,paid
+474,2026-10-30 03:57:00,NL,Filter papers,2,4.20,paid
+475,2026-10-30 05:33:00,NL,Coffee beans 1 kg,2,18.50,paid
+476,2026-10-30 10:02:00,BE,Ceramic mug,2,12.00,paid
+477,2026-10-30 12:22:00,NL,Ceramic mug,2,12.00,paid
+478,2026-10-30 16:55:00,NL,Filter papers,4,4.20,paid
+479,2026-10-30 19:38:00,NL,Filter papers,3,4.20,paid
+480,2026-10-30 23:34:00,NL,Filter papers,1,4.20,paid
+481,2026-10-31 00:50:00,NL,Filter papers,4,4.20,paid
+482,2026-10-31 06:10:00,NL,Coffee beans 1 kg,1,18.50,paid
+483,2026-10-31 08:38:00,DE,Coffee beans 1 kg,1,18.50,paid
+484,2026-10-31 12:13:00,BE,Ceramic mug,2,12.00,paid
+485,2026-10-31 15:22:00,NL,Coffee beans 1 kg,4,18.50,paid
+486,2026-10-31 19:18:00,NL,Ceramic mug,2,12.00,refunded
+487,2026-10-31 21:18:00,DE,Coffee beans 1 kg,3,18.50,paid
+488,2026-10-31 22:00:00,DE,Filter papers,2,4.20,cancelled
+489,2026-11-01 01:55:00,DE,Coffee beans 1 kg,2,18.50,paid
+490,2026-11-01 04:43:00,DE,Ceramic mug,1,12.00,paid
+491,2026-11-01 06:35:00,BE,Filter papers,2,4.20,paid
+492,2026-11-01 07:25:00,DE,Filter papers,2,4.20,paid
+493,2026-11-01 09:51:00,DE,Filter papers,3,4.20,refunded
+494,2026-11-01 15:15:00,NL,Coffee beans 1 kg,3,18.50,refunded
+495,2026-11-01 20:44:00,NL,Filter papers,2,4.20,paid
+496,2026-11-01 21:33:00,NL,Ceramic mug,3,12.00,paid
+497,2026-11-01 22:47:00,DE,Filter papers,2,4.20,paid
+498,2026-11-02 00:03:00,FR,Coffee beans 1 kg,4,18.50,refunded
+499,2026-11-02 04:50:00,BE,Ceramic mug,4,12.00,paid
+500,2026-11-02 07:05:00,DE,Filter papers,2,4.20,paid

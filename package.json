@@ -1,0 +1,9 @@
+{
+  "name": "veldhost-warehouse-examples",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "setup": "node scripts/setup.mjs" },
+  "dependencies": { "@veldhost/sdk": "^0.1.0" }
+}
